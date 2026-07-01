@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+    color: #1E212C;
+    background: #fff;
+}
+
+.about-page {
+    width: 100%;
+    overflow: hidden;
+}
+
+.container {
+    width: 1230px;
+    max-width: calc(100% - 30px);
+    margin: 0 auto;
+}
+
+
+
+.about-hero {
+    background: #F4F5F6;
+    padding: 80px 0 100px;
+}
+
+.hero-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+.hero-content {
+    max-width: 495px;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    color: #787A80;
+    margin-bottom: 24px;
+}
+
+.breadcrumb span {
+    margin: 0 8px;
+}
+
+.title {
+    font-size: 72px;
+    line-height: 94px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.desc {
+    font-size: 20px;
+    line-height: 32px;
+    color: #787A80;
+}
+
+.hero-buildings {
+    width: 620px;
+    max-width: 100%;
+    display: block;
+}
+
+
+
+.stats {
+    padding: 120px 0;
+    background: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+}
+
+
+.card img {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px;
+    min-height: 48px;
+    max-width: 48px;
+    max-height: 48px;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 24px;
+}
+
+.num {
+    font-size: 46px;
+    line-height: 1;
+    font-weight: 700;
+    color: #FF5A30;
+    margin-bottom: 16px;
+}
+
+.card p {
+    width: 180px;
+    font-size: 16px;
+    line-height: 26px;
+    color: #787A80;
+}
+
+
+.ceo {
+    position: relative;
+    padding: 120px 0 160px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.ceo::after {
+    content: "";
+    position: absolute;
+    right: -100px;
+    bottom: 0;
+    width: 600px;
+    height: 600px;
+    background: url("../assets/background-lines.png") no-repeat;
+    background-size: contain;
+    opacity: .15;
+    z-index: 0;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+    position: relative;
+    z-index: 2;
+}
+
+.ceo-img {
+    width: 495px;
+    height: 580px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.quote-box {
+    width: 735px;
+    background: #fff;
+    padding: 70px;
+    margin-left: -90px;
+    border-radius: 4px;
+    box-shadow: 0 40px 80px rgba(30, 33, 44, 0.12);
+    position: relative;
+    z-index: 3;
+}
+
+.quote-box::before {
+    content: "❝";
+    position: absolute;
+    left: 40px;
+    top: 30px;
+    font-size: 42px;
+    color: #FF5A30;
+    font-weight: 700;
+}
+
+.quote {
+    font-size: 20px;
+    line-height: 40px;
+    font-weight: 700;
+    color: #1E212C;
+    margin-bottom: 24px;
+}
+
+.second {
+    margin-bottom: 50px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.footer-info h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.footer-info span {
+    font-size: 16px;
+    color: #787A80;
+}
+
+.sign {
+    width: 120px;
+    height: auto;
+}

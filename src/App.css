@@ -1,0 +1,45 @@
+/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap');
+
+:root {
+  --color-primary: #FF5A30;     /* Фирменный оранжевый Createx */
+  --color-dark: #1E212C;        /* Глубокий черный для текста */
+  --color-grey: #787A80;        /* Серый для подписей */
+  --font-main: 'Ubuntu', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-dark);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ограничитель строго по сетке макета */
+.container {
+  max-width: 1260px; /* 1230px контент + 30px боковые паддинги */
+  margin: 0 auto;
+  padding: 0 15px;
+  width: 100%;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  transition: all 0.2s ease-in-out;
+}

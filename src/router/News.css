@@ -1,0 +1,224 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+    background: #F4F5F7;
+    color: #1E212C;
+}
+
+
+.container {
+    width: 1230px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+
+
+.news-hero {
+    padding: 80px 0 100px;
+    background: #F4F5F7;
+}
+
+.hero-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.breadcrumb {
+    font-size: 14px;
+    color: #787A80;
+    margin-bottom: 24px;
+}
+
+.title {
+    font-size: 72px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.desc {
+    font-size: 20px;
+    color: #787A80;
+}
+
+.hero-img {
+    width: 600px;
+    max-width: 100%;
+}
+
+
+
+.categories {
+    background: #fff;
+    padding: 60px 0 40px;
+    text-align: center;
+}
+
+.cat-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.cat-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cat-buttons button {
+    padding: 10px 18px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #787A80;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+.cat-buttons button:hover {
+    color: #FF5A30;
+    border-color: #FF5A30;
+}
+
+.cat-buttons .active {
+    border: 1px solid #FF5A30;
+    color: #FF5A30;
+}
+
+
+.news-grid {
+    background: #fff;
+    padding: 40px 0 80px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+.card {
+    background: #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 12px 30px rgba(13, 59, 224, 0.08);
+}
+
+
+.card:hover {
+    box-shadow: 0 12px 35px rgba(30, 33, 44, 0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+   
+}
+
+.card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    padding: 16px 16px 8px;
+    line-height: 140%;
+}
+
+.meta {
+    font-size: 12px;
+    color: #787A80;
+    padding: 0 16px;
+    margin-bottom: 8px;
+}
+
+.text {
+    font-size: 14px;
+    color: #787A80;
+    padding: 0 16px 20px;
+    line-height: 160%;
+}
+
+
+
+.pagination {
+    background: #fff;
+    padding: 40px 0 100px;
+    text-align: center;
+}
+
+.pages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.pages span {
+    font-size: 16px;
+    color: #1E212C;
+    cursor: pointer;
+}
+
+.pages span:hover {
+    color: #FF5A30;
+}
+
+.pages .active {
+    color: #FF5A30;
+    font-weight: 700;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .hero-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 54px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+
+    .title {
+        font-size: 40px;
+    }
+
+    .desc {
+        font-size: 18px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cat-buttons {
+        flex-direction: column;
+    }
+
+    .cat-buttons button {
+        width: 100%;
+    }
+}

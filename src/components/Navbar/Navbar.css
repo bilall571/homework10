@@ -1,0 +1,149 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap');
+
+:root {
+  --header-bg: #ffffff;
+  --color-primary: #FF5A30;     
+  --color-dark: #1E212C;       
+  --color-links: #424551;       
+  --color-muted: #787A80;       
+  --font-main: 'Ubuntu', sans-serif;
+}
+
+
+.header-container {
+  max-width: 1260px; 
+  margin: 0 auto;
+  padding: 0 15px;
+  width: 100%;
+}
+
+
+.main-header {
+  background-color: var(--header-bg);
+  font-family: var(--font-main);
+  padding: 26px 0; 
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.header-logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--color-dark);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.header-logo span {
+  color: var(--color-primary);
+}
+
+
+.header-nav {
+  display: flex;
+  gap: 40px; 
+}
+
+.nav-item {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-links);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  color: var(--color-primary);
+}
+
+
+.header-contacts {
+  display: flex;
+  gap: 36px; 
+}
+
+.contact-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-icon {
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.contact-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--cx-muted);
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+
+
+.contact-link {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-dark);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.contact-link:hover {
+  color: var(--color-primary);
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+  .header-row {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .header-nav {
+    gap: 24px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .main-header {
+    padding: 15px 0;
+  }
+  .header-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+  .header-contacts {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+  .contact-box {
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+  }
+}
